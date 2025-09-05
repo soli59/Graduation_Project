@@ -1,0 +1,17 @@
+// src/main.jsx
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import App from "./App";
+import "./index.css";
+import { HeroUIProvider } from "@heroui/react";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <HeroUIProvider>
+        <App />
+      </HeroUIProvider>
+    </BrowserRouter>
+  </React.StrictMode>
+);
